@@ -100,7 +100,7 @@ can't open file '/Users/.../Project 1/"/Users/.../Project 1/.gitignore/test_conn
 - **What happened:** By accident, `.gitignore` had been created as a **folder**, and `test_connection.py` was saved *inside* it. The folder name `Project 1` also has a space, which made the path quoting messy.
 - **Fix** (run one line at a time in the terminal):
   ```
-  cd "/Users/shrjein/Projects/Data-Project/Project 1"   # go to the project (quotes because of the space)
+  cd "/Users/<your-name>/Projects/My Project"            # go to the project (quotes because of the space)
   ls -a .gitignore                                      # see what's inside the wrong folder
   mv .gitignore/test_connection.py .                    # move the Python file out
   rmdir .gitignore                                      # delete the now-empty folder
@@ -215,8 +215,8 @@ python3 test_connection.py
 
 ### Next steps
 
-- [ ] Commit to GitHub: `git add .` → `git status` (check `.env` is **not** listed) → `git commit -m "Connect to Supabase Postgres database"` → `git push`
-- [ ] Load a practice dataset into a Supabase table and query it from Python.
+- [x] Commit to GitHub: `git add .` → `git status` (check `.env` is **not** listed) → `git commit -m "Connect to Supabase Postgres database"` → `git push`
+- [x] Load a practice dataset into a Supabase table and query it from Python.
 - [ ] Confirm the new PostgreSQL connection in VS Code Database Client works with `SELECT 1;`.
 
 ## 2026-12-07 (later) — Analysis and turning this into a portfolio project

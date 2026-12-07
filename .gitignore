@@ -1,0 +1,23 @@
+# Secrets: never upload these
+.env
+
+# Raw data: download it from Kaggle instead (see data/README.md)
+data/*.csv
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+.venv-*/
+
+# Mac system files
+.DS_Store
+
+# Jupyter notebook autosaves
+.ipynb_checkpoints/
+
+# VS Code personal settings
+.vscode/
